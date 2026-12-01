@@ -1,0 +1,8 @@
+{
+  "workspace": "/absolute/path/to/daily-workspace",
+  "python": "/absolute/path/to/python-3.11-env/bin/python",
+  "journal_dir": "journal",
+  "checkpoint_dir": "checkpoints",
+  "state_dir": "operations",
+  "timezone": "Asia/Shanghai"
+}

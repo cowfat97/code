@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "video",
+  "version": "0.1.0",
+  "description": "Codex 内的 2D H3 Ref2VA 视频项目、逐镜生成与片段验收"
+}

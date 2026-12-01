@@ -1,0 +1,11 @@
+{
+  "name": "daily",
+  "version": "1.0.0",
+  "description": "本地日记记录与复盘，以及基于 Markdown Checkpoint 的轻量任务恢复。",
+  "skills": "./skills/",
+  "requires_local_executor": true,
+  "interface": {
+    "displayName": "Daily",
+    "shortDescription": "记录日常事实、复盘和恢复持续任务"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "project_id": "example",
+  "title": "示例项目",
+  "route": "2d-h3-ref2va",
+  "target_seconds": 10,
+  "output_root": "media",
+  "sample_shot": "SH01",
+  "require_audio": true,
+  "service": null
+}
