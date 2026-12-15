@@ -2,10 +2,10 @@ CLAUDE.md
 .idea
 .vscode
 
-# Qwen 运行文件
-/Qwen/log/
-/Qwen/**/__pycache__/
-/Qwen/**/*.py[cod]
-/Qwen/.venv/
+# 运行文件
+**/__pycache__/
+*.py[cod]
+**/.venv/
+**/log/
 .DS_Store
 AGENTS.md
